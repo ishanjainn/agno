@@ -41,6 +41,7 @@ agent = Agent(
 - [`mysql`](mysql/) - MySQL relational database integration
 - [`redis`](redis/) - Redis in-memory data structure store integration
 - [`valkey`](valkey/) - Valkey in-memory data structure store integration
+- [`dragonfly`](dragonfly/) - Dragonfly in-memory data store integration (Redis protocol, uses `RedisDb`)
 - [`singlestore`](singlestore/) - SingleStore distributed SQL database integration
 - [`firestore`](firestore/) - Google Cloud Firestore NoSQL database integration
 - [`dynamodb`](dynamodb/) - AWS DynamoDB NoSQL database integration
